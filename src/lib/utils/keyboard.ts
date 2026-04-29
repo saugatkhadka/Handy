@@ -117,8 +117,7 @@ export const getKeyName = (
       return punctuationMap[code];
     }
 
-    // For any other codes, try to convert to a reasonable format
-    return code.toLowerCase().replace(/([a-z])([A-Z])/g, "$1 $2");
+    return code;
   }
 
   // Fallback to e.key if e.code is not available
